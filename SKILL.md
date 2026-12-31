@@ -1,5 +1,5 @@
 ---
-name: strategy-lifecycle-control
+name: skill-strategy-lifecycle
 description: Use when evaluating a frozen quantitative strategy lifecycle with point-in-time state replay, comparing always-on, threshold, downweight, retirement, cooldown, and reactivation rules, and producing out-of-sample returns, opportunity cost, and an auditable state ledger.
 quantSkills:
   schema_version: 2.0.0
